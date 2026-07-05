@@ -1,1 +1,3 @@
-250.0,Food,Cash,butter naan
+1,257.0,Travel,Cash,na
+2,359.0,Food,Credit Card,tasty
+3,509.0,Shopping,Cash,hehe

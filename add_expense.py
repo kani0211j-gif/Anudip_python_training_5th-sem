@@ -58,9 +58,19 @@ def add_expense():
             print("Invalid payment mode! Please try again.")
 
     description = input("Enter Description (Optional): ")  
+
     category = categories[int(category) - 1]
     payment_mode = payment_modes[int(payment_mode) - 1]
+
+    try:
+        file = open("expenses.txt","r")
+        lines = file.readlines()
+        expense_id = len(lines)+1
+        file.close()
+    except FileNotFoundError:
+        expense_id = 1
+
     file = open("expenses.txt", "a")
-    file.write(f"{amount},{category},{payment_mode},{description}\n")
+    file.write(f"{expense_id},{amount},{category},{payment_mode},{description}\n")
     file.close()
    
