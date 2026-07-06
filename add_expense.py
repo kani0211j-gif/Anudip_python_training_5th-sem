@@ -1,5 +1,6 @@
 from validation import validate_amount, validate_category, validate_payment_mode, validate_description
 def add_expense():
+    print("Add Expense Module running ")
     categories = [
     "Food",
     "Travel",
@@ -63,14 +64,24 @@ def add_expense():
     payment_mode = payment_modes[int(payment_mode) - 1]
 
     try:
-        file = open("expenses.txt","r")
+        file = open("expenses.txt", "r")
         lines = file.readlines()
-        expense_id = len(lines)+1
+
+        if len(lines) == 0:
+            expense_id = 1
+        else:
+            last_line = lines[-1]
+            last_id = last_line.strip().split(",")[0]
+            expense_id = int(last_id) + 1
+            
+            
+            
         file.close()
+
     except FileNotFoundError:
         expense_id = 1
 
     file = open("expenses.txt", "a")
     file.write(f"{expense_id},{amount},{category},{payment_mode},{description}\n")
     file.close()
-   
+    print("Expense added successfully!")

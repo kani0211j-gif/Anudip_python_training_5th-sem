@@ -31,7 +31,9 @@ def main():
         elif choice == '5':
             generate_report()
         elif choice == '6':
+            print("=" * 50)
             print("Thank you for using the Personal Expense Tracker!")
+            print("=" * 50)
             break
         else:
             print("Invalid choice. Please try again.")
