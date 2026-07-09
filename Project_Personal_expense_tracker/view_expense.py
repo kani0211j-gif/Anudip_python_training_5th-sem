@@ -1,5 +1,9 @@
+#--------------------------------------------------------------------------------
+#to view the expenses from the expenses.txt file
 def view_expense():
     print("View Expense Module")
+#---------------------------------------------------------------------------------
+#to read the expenses from the expenses.txt file and display them to the user
     file = open("expenses.txt", "r")
     lines = file.readlines()
 
@@ -17,3 +21,4 @@ def view_expense():
             print("Description :", description)
             print("-" * 50)
     file.close()
+#---------------------------------------------------------------------------------

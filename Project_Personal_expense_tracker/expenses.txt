@@ -2,3 +2,4 @@
 2,359.0,Food,Credit Card,tasty
 4,34.0,Food,Cash,
 5,45.0,Shopping,Credit Card,
+6,1000.0,Shopping,Credit Card,

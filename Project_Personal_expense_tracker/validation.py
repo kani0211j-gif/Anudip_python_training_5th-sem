@@ -1,3 +1,4 @@
+# validation from the user for amount
 def validate_amount(amount):
     try:
         amount = float(amount)
@@ -7,8 +8,8 @@ def validate_amount(amount):
             return False
     except:
         return False
-
-
+#--------------------------------------------------------------------
+#validation from the user for category
 def validate_category(category):
     try:
         category = int(category)
@@ -20,8 +21,8 @@ def validate_category(category):
 
     except:
         return False
-
-
+#--------------------------------------------------------------------
+# to validate the payment mode entered by the user
 def validate_payment_mode(payment_mode):
     try:
         payment_mode = int(payment_mode)
@@ -33,7 +34,7 @@ def validate_payment_mode(payment_mode):
 
     except:
         return False
-
-
+#---------------------------------------------------------------------
+# to validate the description entered by the user
 def validate_description(description):
     return True
